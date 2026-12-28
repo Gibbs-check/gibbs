@@ -116,10 +116,11 @@ After each try, everything goes back to exactly how it was. That's why "5 out of
 | Practice app with 9 planted bugs | **9 of 9 found**, in under 2 minutes |
 | The same app, repaired | **0 false alarms** |
 | Open-source projects whose code it has read | **1,998** |
-| Open-source apps it has checked from start to end by itself | **more than 250** |
-| Automated tests of Gibbs itself | **1,700+** |
+| Open-source apps it has checked from start to end by itself | **463** |
+| 68 of its finds in those apps, picked at random and judged by a separate AI that read the code | **54 true**: 30 that matter, 24 small ones |
+| Automated tests of Gibbs itself | **1,800+** |
 
-On real apps it still raises some false alarms. Making them fewer is what we're working on right now.
+**What these numbers don't say:** in the last big test it tried 1,187 apps and finished 423 of them. The others didn't start, or it found no way to sign in. 14 of the 68 finds were no real bug, and it often called a small bug "high". The judge was one AI, not a person. Fewer false alarms and a better sense of what matters are what we're working on right now.
 
 ## What it can't do yet
 
@@ -134,7 +135,7 @@ Early preview. This repository holds the documentation and the demo report. The 
 
 **Next steps**
 
-- [ ] Fewer false alarms on real apps
+- [ ] Fewer false alarms on real apps, and small bugs called small
 - [ ] First release on npm
 - [ ] **Gibbs Check**, a GitHub App that checks every pull request
 
