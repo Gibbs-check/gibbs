@@ -116,17 +116,18 @@ After each try, everything goes back to exactly how it was. That's why "5 out of
 | Practice app with 9 planted bugs | **9 of 9 found**, in under 2 minutes |
 | The same app, repaired | **0 false alarms** |
 | Open-source projects whose code it has read | **1,998** |
-| Open-source apps it has checked from start to end by itself | **463** |
-| 68 of its finds in those apps, picked at random and judged by a separate AI that read the code | **54 true**: 30 that matter, 24 small ones |
+| Open-source apps it has checked from start to end by itself | **532** |
+| 60 of its finds, picked at random from apps we never tuned on, judged by a separate AI that read the code | **53 true**: 32 that matter, 21 small ones |
 | Automated tests of Gibbs itself | **1,800+** |
 
-**What these numbers don't say:** in the last big test it tried 1,187 apps and finished 423 of them. The others didn't start, or it found no way to sign in. 14 of the 68 finds were no real bug, and it often called a small bug "high". The judge was one AI, not a person. Fewer false alarms and a better sense of what matters are what we're working on right now.
+**What these numbers don't say:** in the last big test it tried 1,187 apps, and it can check about 490 of them today. The others don't start, or it finds no way to sign in. 7 of the 60 finds were no real bug, and how serious a bug is was right in 37 of 60. The judge was one AI, not a person.
 
 ## What it can't do yet
 
 - It checks **Node.js** apps with **PostgreSQL** or **MongoDB**. Other languages and databases come later.
 - It needs Linux on x64. On Windows it runs through WSL.
 - It can't get into apps where people sign in only with Google or a similar service.
+- It is weak on everyday mistakes, like a wrong sum, a wrong date or a list that leaves something out. That is what we build next.
 - It tries what its visit opens. When it finds nothing, that is **not** a promise that there are no bugs. The report always lists what was not checked.
 
 ## Status
