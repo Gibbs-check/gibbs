@@ -116,11 +116,11 @@ After each try, everything goes back to exactly how it was. That's why "5 out of
 | Practice app with 9 planted bugs | **9 of 9 found**, in under 2 minutes |
 | The same app, repaired | **0 false alarms** |
 | Open-source projects whose code it has read | **1,998** |
-| Open-source apps it has checked from start to end by itself | **532** |
+| Open-source apps it has checked from start to end by itself | **610** |
 | 60 of its finds, picked at random from apps we never tuned on, judged by a separate AI that read the code | **53 true**: 32 that matter, 21 small ones |
 | Automated tests of Gibbs itself | **1,800+** |
 
-**What these numbers don't say:** in the last big test it tried 1,187 apps, and it can check about 490 of them today. The others don't start, or it finds no way to sign in. 7 of the 60 finds were no real bug, and how serious a bug is was right in 37 of 60. The judge was one AI, not a person.
+**What these numbers don't say:** it has tried 1,298 apps so far, and it can check about 600 of them today. The others don't start, or it finds no way to sign in. 7 of the 60 finds were no real bug, and how serious a bug is was right in 37 of 60. The judge was one AI, not a person.
 
 ## What it can't do yet
 
